@@ -26,7 +26,7 @@
       "prerequisito": "Potenciação, equação do 2º grau e mudança de base logarítmica",
       "exercicio_exemplo": "Resolve: <span class='math'>(2 + √3)<sup>x</sup> + (2 - √3)<sup>x</sup> = 4</span>",
       "resolucao_passo_a_passo": "<strong>1. Identificar bases inversas:</strong> Como <span class='math'>(2+√3)(2-√3) = 4 - 3 = 1</span>, temos <span class='math'>2-√3 = (2+√3)<sup>-1</sup></span>.<br><strong>2. Mudança de variável:</strong> Fazendo <span class='math'>t = (2+√3)<sup>x</sup></span>, obtemos <span class='math'>t + <span class='frac'><span>1</span><span>t</span></span> = 4 ⇒ t<sup>2</sup> - 4t + 1 = 0</span>.<br><strong>3. Raízes:</strong> <span class='math'>t = 2 ± √3</span>.<br><strong>4. Solução:</strong> Para <span class='math'>t = 2+√3 ⇒ x = 1</span>; para <span class='math'>t = 2-√3 ⇒ x = -1</span>. Logo, <span class='math'>S = {-1, 1}</span>.",
-      "pdf_url": "#"
+      "pdf_url": "assets/pdfs/guia-resolvido-1t.pdf"
     },
     {
       "id": "mat-1t-limites-notaveis",
@@ -37,7 +37,7 @@
       "prerequisito": "Casos notáveis e limite fundamental lim<sub>u→0</sub> (e<sup>u</sup> - 1)/u = 1",
       "exercicio_exemplo": "Calcula: <span class='math'>lim<sub>x→0</sub> <span class='frac'><span>e<sup>ax</sup> - e<sup>bx</sup></span><span>x</span></span></span>",
       "resolucao_passo_a_passo": "<strong>1. Artifício algébrico:</strong> Subtraímos e somamos 1 no numerador: <span class='math'><span class='frac'><span>(e<sup>ax</sup> - 1) - (e<sup>bx</sup> - 1)</span><span>x</span></span></span>.<br><strong>2. Separar os limites:</strong> <span class='math'>a · lim<sub>x→0</sub> <span class='frac'><span>e<sup>ax</sup> - 1</span><span>ax</span></span> - b · lim<sub>x→0</sub> <span class='frac'><span>e<sup>bx</sup> - 1</span><span>bx</span></span></span>.<br><strong>3. Resultado:</strong> Como ambos os limites valem 1, obtemos <span class='math'>a(1) - b(1) = a - b</span>.",
-      "pdf_url": "#"
+      "pdf_url": "assets/pdfs/lista-treino-1t.pdf"
     },
     {
       "id": "mat-1t-continuidade-definicao",
@@ -48,7 +48,7 @@
       "prerequisito": "Limites laterais e regra de ouro da continuidade",
       "exercicio_exemplo": "Estuda <span class='math'>f(x) = e<sup>3x-2</sup></span> no ponto <span class='math'>x<sub>0</sub> = 2</span> aplicando a definição.",
       "resolucao_passo_a_passo": "<strong>1. Fórmula:</strong> <span class='math'>f'(2) = lim<sub>h→0</sub> <span class='frac'><span>f(2+h) - f(2)</span><span>h</span></span></span>.<br><strong>2. Substituição:</strong> <span class='math'>lim<sub>h→0</sub> <span class='frac'><span>e<sup>3(2+h)-2</sup> - e<sup>4</sup></span><span>h</span></span> = e<sup>4</sup> · lim<sub>h→0</sub> <span class='frac'><span>e<sup>3h</sup> - 1</span><span>h</span></span></span>.<br><strong>3. Ajuste do expoente:</strong> <span class='math'>3e<sup>4</sup> · lim<sub>h→0</sub> <span class='frac'><span>e<sup>3h</sup> - 1</span><span>3h</span></span> = 3e<sup>4</sup> · 1 = 3e<sup>4</sup></span>. Como existe derivada finita, a função é derivável e contínua em <span class='math'>x<sub>0</sub> = 2</span>.",
-      "pdf_url": "#"
+      "pdf_url": "assets/pdfs/guia-resolvido-1t.pdf"
     },
     {
       "id": "mat-1t-derivacao-logaritmica",
@@ -59,7 +59,7 @@
       "prerequisito": "Propriedade ln(a<sup>b</sup>) = b·ln(a) e regra do produto",
       "exercicio_exemplo": "Calcula a derivada de <span class='math'>y = x<sup>x<sup>2</sup></sup></span> (Questão 3b da Prova).",
       "resolucao_passo_a_passo": "<strong>1. Aplicar ln nos dois lados:</strong> <span class='math'>ln(y) = ln(x<sup>x<sup>2</sup></sup>) ⇒ ln(y) = x<sup>2</sup> · ln(x)</span>.<br><strong>2. Derivar implicitamente:</strong> <span class='math'><span class='frac'><span>y'</span><span>y</span></span> = 2x · ln(x) + x<sup>2</sup> · <span class='frac'><span>1</span><span>x</span></span> = 2x·ln(x) + x</span>.<br><strong>3. Isolar y':</strong> <span class='math'>y' = x<sup>x<sup>2</sup></sup> · x(2ln(x) + 1) = x<sup>x<sup>2</sup> + 1</sup>(2ln(x) + 1)</span>.",
-      "pdf_url": "#"
+      "pdf_url": "assets/pdfs/guia-resolvido-1t.pdf"
     },
     {
       "id": "mat-1t-regras-cadeia-quociente",
@@ -70,7 +70,7 @@
       "prerequisito": "Regra do quociente, regra da raiz e arcos metade",
       "exercicio_exemplo": "Deriva: <span class='math'>y = <span class='frac'><span>1 + cos(2x)</span><span>1 - cos(2x)</span></span></span> (Questão 3a da Prova).",
       "resolucao_passo_a_passo": "<strong>1. Simplificar antes de derivar:</strong> Usando <span class='math'>1 + cos(2x) = 2cos<sup>2</sup>(x)</span> e <span class='math'>1 - cos(2x) = 2sen<sup>2</sup>(x)</span>, temos <span class='math'>y = cotg<sup>2</sup>(x)</span>.<br><strong>2. Aplicar regra da cadeia:</strong> <span class='math'>y' = 2·cotg(x) · (-cossec<sup>2</sup>(x))</span>.<br><strong>3. Forma final:</strong> <span class='math'>y' = -2·cotg(x)·cossec<sup>2</sup>(x) = -<span class='frac'><span>2cos(x)</span><span>sen<sup>3</sup>(x)</span></span></span>.",
-      "pdf_url": "#"
+      "pdf_url": "assets/pdfs/lista-treino-1t.pdf"
     },
     {
       "id": "ele-1t-capacitor",
