@@ -1,0 +1,186 @@
+{
+  "prerequisitos": [
+    {
+      "titulo": "Potências e Equações Exponenciais",
+      "descricao": "Decomposição em fatores primos, mudança de variável (<span class='math'>t = a<sup>x</sup></span>) e bases conjugadas (<span class='math'>(2 + √3)(2 - √3) = 1</span>).",
+      "exemplo": "<span class='math'>36<sup>x</sup> - 2·18<sup>x</sup> - 8·9<sup>x</sup> = 0</span> → dividir por <span class='math'>9<sup>x</sup></span> para obter <span class='math'>(2<sup>x</sup>)<sup>2</sup> - 2(2<sup>x</sup>) - 8 = 0</span>."
+    },
+    {
+      "titulo": "Propriedades dos Logaritmos",
+      "descricao": "Mudança de base (<span class='math'>1 / log<sub>b</sub>a = log<sub>a</sub>b</span>), logaritmo do produto/quociente e domínio de existência (<span class='math'>logaritmando &gt; 0</span>).",
+      "exemplo": "<span class='math'>a<sup>log<sub>a</sub>b + 1</sup> = a · b</span> e <span class='math'>log<sub>1/4</sub>(u) = <span class='frac'><span>1</span><span>2</span></span> log<sub>1/2</sub>(u)</span>."
+    },
+    {
+      "titulo": "Identidades Trigonométricas",
+      "descricao": "Fórmulas do arco duplo e arco metade aplicadas na simplificação de limites, derivadas, integrais e números complexos.",
+      "exemplo": "<span class='math'>1 + cos(2x) = 2cos<sup>2</sup>(x)</span> e <span class='math'>1 - cos(2x) = 2sen<sup>2</sup>(x)</span>."
+    }
+  ],
+  "materiais": [
+    {
+      "id": "mat-1t-prerequisitos-prova",
+      "trimestre": "1T",
+      "disciplina": "matematica",
+      "titulo": "Equações Exponenciais e Logarítmicas (Prova Trimestral)",
+      "resumo": "Resolução analítica das questões de equações exponenciais conjugadas e logaritmos de bases fracionárias.",
+      "prerequisito": "Potenciação, equação do 2º grau e mudança de base logarítmica",
+      "exercicio_exemplo": "Resolve: <span class='math'>(2 + √3)<sup>x</sup> + (2 - √3)<sup>x</sup> = 4</span>",
+      "resolucao_passo_a_passo": "<strong>1. Bases inversas:</strong> Como <span class='math'>(2+√3)(2-√3) = 4 - 3 = 1</span>, temos <span class='math'>2-√3 = (2+√3)<sup>-1</sup></span>.<br><strong>2. Mudança de variável:</strong> Fazendo <span class='math'>t = (2+√3)<sup>x</sup></span>, obtemos <span class='math'>t + <span class='frac'><span>1</span><span>t</span></span> = 4 ⇒ t<sup>2</sup> - 4t + 1 = 0</span>.<br><strong>3. Raízes:</strong> <span class='math'>t = 2 ± √3</span>.<br><strong>4. Solução:</strong> Para <span class='math'>t = 2+√3 ⇒ x = 1</span>; para <span class='math'>t = 2-√3 ⇒ x = -1</span>. Conjunto solução: <span class='math'>S = {-1, 1}</span>.",
+      "pdf_url": "assets/pdfs/guia-resolvido-1t.pdf"
+    },
+    {
+      "id": "mat-1t-limites-notaveis",
+      "trimestre": "1T",
+      "disciplina": "matematica",
+      "titulo": "Indeterminações 0/0 e Limites Exponenciais Notáveis",
+      "resumo": "Fatoração polinomial, artifício de adição e subtração no numerador e aplicação de infinitésimos equivalentes.",
+      "prerequisito": "Casos notáveis e limite fundamental lim<sub>u→0</sub> (e<sup>u</sup> - 1)/u = 1",
+      "exercicio_exemplo": "Calcula: <span class='math'>lim<sub>x→0</sub> <span class='frac'><span>e<sup>ax</sup> - e<sup>bx</sup></span><span>x</span></span></span>",
+      "resolucao_passo_a_passo": "<strong>1. Decomposição:</strong> Subtraímos e somamos 1 no numerador: <span class='math'><span class='frac'><span>(e<sup>ax</sup> - 1) - (e<sup>bx</sup> - 1)</span><span>x</span></span></span>.<br><strong>2. Separação:</strong> <span class='math'>a · lim<sub>x→0</sub> <span class='frac'><span>e<sup>ax</sup> - 1</span><span>ax</span></span> - b · lim<sub>x→0</sub> <span class='frac'><span>e<sup>bx</sup> - 1</span><span>bx</span></span></span>.<br><strong>3. Resultado:</strong> Como ambos os limites valem 1, obtemos <span class='math'>a(1) - b(1) = a - b</span>.",
+      "pdf_url": "assets/pdfs/lista-treino-1t.pdf"
+    },
+    {
+      "id": "mat-1t-continuidade-definicao",
+      "trimestre": "1T",
+      "disciplina": "matematica",
+      "titulo": "Continuidade e Derivabilidade pela Definição",
+      "resumo": "Estudo de funções por ramos e funções exponenciais no ponto através de limites laterais e da definição formal de derivada.",
+      "prerequisito": "Limites laterais e condição necessária de derivabilidade",
+      "exercicio_exemplo": "Estuda <span class='math'>f(x) = e<sup>3x-2</sup></span> no ponto <span class='math'>x<sub>0</sub> = 2</span> aplicando a definição.",
+      "resolucao_passo_a_passo": "<strong>1. Definição:</strong> <span class='math'>f'(2) = lim<sub>h→0</sub> <span class='frac'><span>f(2+h) - f(2)</span><span>h</span></span></span>.<br><strong>2. Substituição:</strong> <span class='math'>lim<sub>h→0</sub> <span class='frac'><span>e<sup>3(2+h)-2</sup> - e<sup>4</sup></span><span>h</span></span> = e<sup>4</sup> · lim<sub>h→0</sub> <span class='frac'><span>e<sup>3h</sup> - 1</span><span>h</span></span></span>.<br><strong>3. Limite notável:</strong> <span class='math'>3e<sup>4</sup> · lim<sub>h→0</sub> <span class='frac'><span>e<sup>3h</sup> - 1</span><span>3h</span></span> = 3e<sup>4</sup></span>. Como a derivada é finita, f é derivável e contínua em <span class='math'>x<sub>0</sub> = 2</span>.",
+      "pdf_url": "assets/pdfs/guia-resolvido-1t.pdf"
+    },
+    {
+      "id": "mat-1t-derivacao-logaritmica",
+      "trimestre": "1T",
+      "disciplina": "matematica",
+      "titulo": "Derivação Logarítmica (Base e Expoente Variáveis)",
+      "resumo": "Aplicação de logaritmo natural para derivar funções exponenciais compostas da forma u(x)<sup>v(x)</sup>.",
+      "prerequisito": "Propriedade ln(a<sup>b</sup>) = b·ln(a) e regra do produto",
+      "exercicio_exemplo": "Calcula a derivada de <span class='math'>y = x<sup>x<sup>2</sup></sup></span> (Questão 3b da Prova).",
+      "resolucao_passo_a_passo": "<strong>1. Logaritmização:</strong> <span class='math'>ln(y) = ln(x<sup>x<sup>2</sup></sup>) ⇒ ln(y) = x<sup>2</sup> · ln(x)</span>.<br><strong>2. Derivação implícita:</strong> <span class='math'><span class='frac'><span>y'</span><span>y</span></span> = 2x · ln(x) + x<sup>2</sup> · <span class='frac'><span>1</span><span>x</span></span> = 2x·ln(x) + x</span>.<br><strong>3. Isolamento de y':</strong> <span class='math'>y' = x<sup>x<sup>2</sup></sup> · x(2ln(x) + 1) = x<sup>x<sup>2</sup> + 1</sup>(2ln(x) + 1)</span>.",
+      "pdf_url": "assets/pdfs/guia-resolvido-1t.pdf"
+    },
+    {
+      "id": "mat-1t-regras-cadeia-quociente",
+      "trimestre": "1T",
+      "disciplina": "matematica",
+      "titulo": "Regras de Derivação, Cadeia e Simplificação Trigonométrica",
+      "resumo": "Simplificação algébrica e trigonométrica prévia para redução de ordem na regra do quociente.",
+      "prerequisito": "Regra do quociente, derivada da raiz e arcos metade",
+      "exercicio_exemplo": "Deriva: <span class='math'>y = <span class='frac'><span>1 + cos(2x)</span><span>1 - cos(2x)</span></span></span> (Questão 3a da Prova).",
+      "resolucao_passo_a_passo": "<strong>1. Simplificação prévia:</strong> Com <span class='math'>1 + cos(2x) = 2cos<sup>2</sup>(x)</span> e <span class='math'>1 - cos(2x) = 2sen<sup>2</sup>(x)</span>, temos <span class='math'>y = cotg<sup>2</sup>(x)</span>.<br><strong>2. Regra da cadeia:</strong> <span class='math'>y' = 2·cotg(x) · (-cossec<sup>2</sup>(x))</span>.<br><strong>3. Expressão final:</strong> <span class='math'>y' = -2·cotg(x)·cossec<sup>2</sup>(x) = -<span class='frac'><span>2cos(x)</span><span>sen<sup>3</sup>(x)</span></span></span>.",
+      "pdf_url": "assets/pdfs/lista-treino-1t.pdf"
+    },
+    {
+      "id": "fis-1t-cinematica-vetorial",
+      "trimestre": "1T",
+      "disciplina": "fisica",
+      "titulo": "Cinemática Vectorial: Componentes Intrínsecas e Raio de Curvatura",
+      "resumo": "Manual com 6 exercícios resolvidos: leis do movimento, aceleração tangencial, normal e ângulo entre velocidade e aceleração.",
+      "prerequisito": "Derivadas de funções polinomiais e produto escalar de vectores",
+      "exercicio_exemplo": "(Prova Oficial) Dada <span class='math'>r(t) = -2t<sup>2</sup>e<sub>x</sub> + 2te<sub>y</sub></span>, determina o raio de curvatura R em t = 2 s.",
+      "resolucao_passo_a_passo": "<strong>1. Velocidade e Aceleração:</strong> <span class='math'>v(t) = -4te<sub>x</sub> + 2e<sub>y</sub></span> e <span class='math'>a = -4e<sub>x</sub></span>.<br><strong>2. Instante t = 2 s:</strong> <span class='math'>v(2) = -8e<sub>x</sub> + 2e<sub>y</sub> ⇒ ||v|| = √68 ≈ 8,25 m/s</span>.<br><strong>3. Componentes:</strong> <span class='math'>a<sub>t</sub> = (v·a)/||v|| = 32/√68 ≈ 3,88 m/s<sup>2</sup></span> e <span class='math'>a<sub>n</sub> = √(4<sup>2</sup> - a<sub>t</sub><sup>2</sup>) ≈ 0,97 m/s<sup>2</sup></span>.<br><strong>4. Raio de curvatura:</strong> <span class='math'>R = v<sup>2</sup>/a<sub>n</sub> = 68 / 0,97 ≈ 136,05 m</span>.",
+      "pdf_url": "assets/pdfs/manual-fisica-1t.pdf"
+    },
+    {
+      "id": "fis-1t-projeteis-horizontal",
+      "trimestre": "1T",
+      "disciplina": "fisica",
+      "titulo": "Lançamento Horizontal e Independência dos Movimentos",
+      "resumo": "Composição de MRU no eixo horizontal (x = v<sub>0</sub>t) e queda livre no eixo vertical (y = y<sub>0</sub> - gt<sup>2</sup>/2).",
+      "prerequisito": "Equações paramétricas e equação cartesiana da parábola",
+      "exercicio_exemplo": "(Prova Oficial) Projéctil lançado horizontalmente de h = 30 m com v<sub>0</sub> = 15 m/s (g = 10 m/s<sup>2</sup>). Calcula o alcance.",
+      "resolucao_passo_a_passo": "<strong>1. Tempo de queda:</strong> <span class='math'>0 = 30 - 5t<sup>2</sup> ⇒ t<sup>2</sup> = 6 ⇒ t ≈ 2,45 s</span>.<br><strong>2. Alcance horizontal:</strong> <span class='math'>x = v<sub>0</sub> · t = 15 × 2,45 ≈ 36,7 m</span>.",
+      "pdf_url": "assets/pdfs/lista-fisica-1t.pdf"
+    },
+    {
+      "id": "fis-1t-projeteis-obliquo",
+      "trimestre": "1T",
+      "disciplina": "fisica",
+      "titulo": "Lançamento Oblíquo e Trajectória Parabólica",
+      "resumo": "Decomposição da velocidade inicial (v<sub>0x</sub> e v<sub>0y</sub>), tempo de subida, altura máxima e alcance horizontal.",
+      "prerequisito": "Trigonometria no triângulo rectângulo (seno e cosseno)",
+      "exercicio_exemplo": "Corpo lançado do solo a 60° com v<sub>0</sub> = 10 m/s (g = 10 m/s<sup>2</sup>, sen 60° = 0,86, cos 60° = 0,5). Acha a velocidade mínima e o alcance.",
+      "resolucao_passo_a_passo": "<strong>1. Velocidade mínima (ponto mais alto):</strong> <span class='math'>v<sub>mín</sub> = v<sub>0x</sub> = 10 · cos(60°) = 5,0 m/s</span>.<br><strong>2. Tempo de subida e voo:</strong> <span class='math'>t<sub>s</sub> = (10 · 0,86)/10 = 0,86 s ⇒ t<sub>total</sub> = 1,72 s</span>.<br><strong>3. Alcance:</strong> <span class='math'>A = v<sub>0x</sub> · t<sub>total</sub> = 5,0 × 1,72 = 8,6 m</span>.",
+      "pdf_url": "assets/pdfs/lista-fisica-1t.pdf"
+    },
+    {
+      "id": "ele-1t-capacitor",
+      "trimestre": "1T",
+      "disciplina": "eletronica",
+      "titulo": "Aplicação em Circuitos: Derivada na Carga de um Condensador",
+      "resumo": "Relação diferencial entre corrente eléctrica e tensão num circuito RC (<span class='math'>i(t) = C · <span class='frac'><span>dv</span><span>dt</span></span></span>).",
+      "prerequisito": "Derivada da função exponencial e<sup>-t/RC</sup>",
+      "exercicio_exemplo": "Dado <span class='math'>v(t) = 5(1 - e<sup>-t/0.01</sup>)</span>, determina a corrente inicial <span class='math'>i(0)</span> para <span class='math'>C = 100 μF</span>.",
+      "resolucao_passo_a_passo": "<strong>1. Derivada da tensão:</strong> <span class='math'><span class='frac'><span>dv</span><span>dt</span></span> = 5 · <span class='frac'><span>1</span><span>0.01</span></span> e<sup>-100t</sup> = 500 e<sup>-100t</sup></span>.<br><strong>2. Corrente i(t):</strong> Multiplicando por <span class='math'>C = 10<sup>-4</sup> F</span>: <span class='math'>i(t) = 10<sup>-4</sup> · 500 e<sup>-100t</sup> = 0.05 e<sup>-100t</sup> A</span>.<br><strong>3. Instante t = 0:</strong> <span class='math'>i(0) = 50 mA</span>.",
+      "pdf_url": "#"
+    },
+    {
+      "id": "mat-2t-bolzano",
+      "trimestre": "2T",
+      "disciplina": "matematica",
+      "titulo": "Tema I: Teorema de Bolzano e Unicidade de Zeros",
+      "resumo": "Demonstração da existência de raízes num intervalo fechado [a, b] e prova de unicidade através da monotonia (sinal de f').",
+      "prerequisito": "Continuidade em intervalos fechados e sinal da 1ª derivada",
+      "exercicio_exemplo": "Mostra que <span class='math'>x<sup>3</sup> + 3x - 1 = 0</span> tem exactamente uma solução real em <span class='math'>]0, 1[</span>.",
+      "resolucao_passo_a_passo": "<strong>1. Continuidade:</strong> <span class='math'>f(x) = x<sup>3</sup> + 3x - 1</span> é polinomial, logo é contínua em [0, 1].<br><strong>2. Bolzano:</strong> <span class='math'>f(0) = -1 &lt; 0</span> e <span class='math'>f(1) = 3 &gt; 0</span>. Como <span class='math'>f(0)·f(1) &lt; 0</span>, existe pelo menos um zero em ]0, 1[.<br><strong>3. Unicidade:</strong> <span class='math'>f'(x) = 3x<sup>2</sup> + 3 &gt; 0</span> para todo x ∈ ℝ (estritamente crescente). Logo, o zero é único.",
+      "pdf_url": "assets/pdfs/guia-resolvido-2t.pdf"
+    },
+    {
+      "id": "mat-2t-otimizacao",
+      "trimestre": "2T",
+      "disciplina": "matematica",
+      "titulo": "Tema II: Problemas de Otimização (Máximos e Mínimos)",
+      "resumo": "Modelação matemática de grandezas geométricas e físicas numa função real e determinação de extremos absolutos.",
+      "prerequisito": "Pontos críticos (f'(x) = 0) e teste da 2ª derivada",
+      "exercicio_exemplo": "De uma folha quadrada de 12 cm cortam-se quadrados de lado x nos cantos para formar uma caixa sem tampa. Determina x para volume máximo.",
+      "resolucao_passo_a_passo": "<strong>1. Função Volume:</strong> <span class='math'>V(x) = x(12 - 2x)<sup>2</sup> = 4x<sup>3</sup> - 48x<sup>2</sup> + 144x</span>, com <span class='math'>0 &lt; x &lt; 6</span>.<br><strong>2. Pontos críticos:</strong> <span class='math'>V'(x) = 12x<sup>2</sup> - 96x + 144 = 0 ⇒ x<sup>2</sup> - 8x + 12 = 0 ⇒ x = 2</span> ou <span class='math'>x = 6</span>.<br><strong>3. Validação:</strong> Como <span class='math'>x &lt; 6</span> e <span class='math'>V''(2) = -48 &lt; 0</span>, o volume é máximo para <strong>x = 2 cm</strong> (<span class='math'>V<sub>máx</sub> = 128 cm<sup>3</sup></span>).",
+      "pdf_url": "assets/pdfs/lista-treino-2t.pdf"
+    },
+    {
+      "id": "mat-2t-primitivas",
+      "trimestre": "2T",
+      "disciplina": "matematica",
+      "titulo": "Tema III: Primitivas e Integral Indefinido",
+      "resumo": "Cálculo de primitivas imediatas, método de substituição de variável e integração por partes.",
+      "prerequisito": "Tabela de derivadas e regra da derivada do produto",
+      "exercicio_exemplo": "Calcula a primitiva: <span class='math'>∫ x · e<sup>2x</sup> dx</span>",
+      "resolucao_passo_a_passo": "<strong>1. Fórmula por partes:</strong> <span class='math'>∫ u·dv = u·v - ∫ v·du</span>.<br><strong>2. Escolhas:</strong> <span class='math'>u = x ⇒ du = dx</span> e <span class='math'>dv = e<sup>2x</sup>dx ⇒ v = <span class='frac'><span>1</span><span>2</span></span>e<sup>2x</sup></span>.<br><strong>3. Integração:</strong> <span class='math'><span class='frac'><span>1</span><span>2</span></span>x·e<sup>2x</sup> - ∫ <span class='frac'><span>1</span><span>2</span></span>e<sup>2x</sup>dx = <span class='frac'><span>e<sup>2x</sup></span><span>4</span></span>(2x - 1) + C</span>.",
+      "pdf_url": "assets/pdfs/guia-resolvido-2t.pdf"
+    },
+    {
+      "id": "mat-2t-integrais-definidos",
+      "trimestre": "2T",
+      "disciplina": "matematica",
+      "titulo": "Tema IV: Integrais Definidos e Área Entre Curvas",
+      "resumo": "Aplicação do Teorema Fundamental do Cálculo (Regra de Barrow) na determinação de áreas planas delimitadas por funções.",
+      "prerequisito": "Primitivação e pontos de interseção de funções",
+      "exercicio_exemplo": "Calcula a área da região limitada pelas curvas <span class='math'>y = x<sup>2</sup></span> e <span class='math'>y = 2x</span>.",
+      "resolucao_passo_a_passo": "<strong>1. Interseções:</strong> <span class='math'>x<sup>2</sup> = 2x ⇒ x(x - 2) = 0 ⇒ x = 0</span> e <span class='math'>x = 2</span>.<br><strong>2. Integral definido:</strong> Em ]0, 2[, <span class='math'>2x &gt; x<sup>2</sup></span>. Logo, <span class='math'>A = ∫<sub>0</sub><sup>2</sup> (2x - x<sup>2</sup>) dx</span>.<br><strong>3. Regra de Barrow:</strong> <span class='math'>[x<sup>2</sup> - <span class='frac'><span>x<sup>3</sup></span><span>3</span></span>]<sub>0</sub><sup>2</sup> = (4 - <span class='frac'><span>8</span><span>3</span></span>) - 0 = <span class='frac'><span>4</span><span>3</span></span> u.a.</span>",
+      "pdf_url": "assets/pdfs/lista-treino-2t.pdf"
+    },
+    {
+      "id": "mat-2t-complexos",
+      "trimestre": "2T",
+      "disciplina": "matematica",
+      "titulo": "Tema V: Números Complexos e Domínio Plano (Argand)",
+      "resumo": "Operações nas formas algébrica e trigonométrica, módulos e representação geométrica de condições no plano complexo.",
+      "prerequisito": "Unidade imaginária (i<sup>2</sup> = -1), módulo e equação da circunferência",
+      "exercicio_exemplo": "Identifica no plano complexo a condição: <span class='math'>|z - 2 + i| ≤ 3</span> e <span class='math'>Re(z) &gt; 2</span>.",
+      "resolucao_passo_a_passo": "<strong>1. Círculo:</strong> <span class='math'>|z - (2 - i)| ≤ 3</span> define um círculo fechado de centro <span class='math'>C(2, -1)</span> e raio <span class='math'>R = 3</span>.<br><strong>2. Semi-plano:</strong> <span class='math'>Re(z) &gt; 2</span> equivale a <span class='math'>x &gt; 2</span> (à direita da recta vertical x = 2).<br><strong>3. Região resultante:</strong> Semicírculo direito de centro (2, -1) e raio 3 (fronteira curva incluída, recta x = 2 excluída).",
+      "pdf_url": "assets/pdfs/guia-resolvido-2t.pdf"
+    },
+    {
+      "id": "ele-2t-impedancia",
+      "trimestre": "2T",
+      "disciplina": "eletronica",
+      "titulo": "Aplicação em Circuitos AC: Números Complexos e Impedância",
+      "resumo": "Representação fasorial e cálculo de impedância complexa (<span class='math'>Z = R + jX</span>) em circuitos de corrente alternada.",
+      "prerequisito": "Módulo e argumento de um número complexo",
+      "exercicio_exemplo": "Um circuito série possui resistência <span class='math'>R = 3 Ω</span> e reactância indutiva <span class='math'>X<sub>L</sub> = 4 Ω</span>. Calcula o módulo da impedância |Z|.",
+      "resolucao_passo_a_passo": "<strong>1. Impedância complexa:</strong> <span class='math'>Z = 3 + 4j Ω</span> (na engenharia usa-se j para a unidade imaginária).<br><strong>2. Módulo:</strong> <span class='math'>|Z| = √(3<sup>2</sup> + 4<sup>2</sup>) = √25 = 5 Ω</span>.<br><strong>3. Ângulo de fase:</strong> <span class='math'>θ = arctg(4/3) ≈ 53.1°</span>.",
+      "pdf_url": "#"
+    }
+  ]
+}

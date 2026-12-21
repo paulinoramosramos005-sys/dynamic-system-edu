@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matemática 2º Trimestre (Resoluções) - Dynamic System 1.7</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    @page { size: A4; margin: 15mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #111827;
+      background: #FFFFFF;
+      line-height: 1.55;
+      font-size: 10pt;
+      padding: 20px;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .print-bar {
+      background: #111827; color: #FFFFFF; padding: 10px 16px;
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 20px; border-radius: 4px;
+    }
+    .print-btn {
+      background: #EA580C; color: #FFFFFF; border: none; padding: 7px 14px;
+      font-weight: 700; border-radius: 4px; cursor: pointer;
+    }
+    .header {
+      display: flex; justify-content: space-between; align-items: flex-end;
+      border-bottom: 2px solid #111827; padding-bottom: 10px; margin-bottom: 18px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-name { font-weight: 800; font-size: 12.5pt; letter-spacing: 0.04em; }
+    .brand-ver {
+      font-family: 'JetBrains Mono', monospace; font-size: 8.5pt; font-weight: 700;
+      border: 1.5px solid #111827; padding: 1px 5px; border-radius: 3px;
+    }
+    .brand-sub { display: block; font-size: 7.8pt; color: #4B5563; }
+    .doc-info { text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 8pt; color: #374151; }
+
+    .chapter-title { margin-bottom: 16px; }
+    .chapter-title span { font-family: 'JetBrains Mono', monospace; font-size: 8pt; color: #4B5563; text-transform: uppercase; }
+    .chapter-title h1 { font-size: 14.5pt; font-weight: 800; letter-spacing: -0.01em; }
+
+    h2 {
+      font-size: 10pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+      border-bottom: 1px solid #9CA3AF; padding-bottom: 3px; margin: 18px 0 10px;
+    }
+    .ex-block { margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid #E5E7EB; page-break-inside: avoid; }
+    .ex-num { font-weight: 800; font-size: 10pt; margin-bottom: 4px; }
+    .ex-enunciado { margin-bottom: 8px; color: #1F2937; }
+    .res-label {
+      font-family: 'JetBrains Mono', monospace; font-size: 8pt; font-weight: 700;
+      letter-spacing: 0.05em; margin: 4px 0 6px; display: inline-block; border-bottom: 1.5px solid #111827;
+    }
+    .res-step { margin-bottom: 5px; padding-left: 10px; border-left: 2px solid #D1D5DB; }
+
+    .math { font-family: 'JetBrains Mono', monospace; font-size: 9pt; }
+    .frac {
+      display: inline-flex; flex-direction: column; align-items: center;
+      vertical-align: middle; margin: 0 3px; font-size: 8.5pt; line-height: 1.05;
+    }
+    .frac > span:first-child { border-bottom: 1px solid #111827; padding: 0 3px 1px; }
+    .frac > span:last-child { padding: 1px 3px 0; }
+
+    .footer {
+      margin-top: 20px; padding-top: 8px; border-top: 1px solid #9CA3AF;
+      display: flex; justify-content: space-between; font-size: 8pt; color: #4B5563;
+    }
+    @media print { body { padding: 0; max-width: none; } .no-print { display: none; } }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar no-print">
+    <span>Matemática 12ª Classe • 2º Trimestre — Dynamic System 1.7</span>
+    <button class="print-btn" onclick="window.print()">Guardar como PDF</button>
+  </div>
+
+  <header class="header">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
+        <path d="M32 4L8 14V30C8 45.5 18.2 57.4 32 60C45.8 57.4 56 45.5 56 30V14L32 4Z" stroke="#111827" stroke-width="4" fill="#FFF"/>
+        <rect x="23" y="23" width="18" height="18" rx="3" stroke="#111827" stroke-width="3"/>
+        <path d="M44 12C49.5 12 54 16.5 54 22M44 17C46.8 17 49 19.2 49 22" stroke="#EA580C" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <span class="brand-name">DYNAMIC SYSTEM <span class="brand-ver">1.7</span></span>
+        <span class="brand-sub">Convocados para transformar e inovar uma geração</span>
+      </div>
+    </div>
+    <div class="doc-info">MATEMÁTICA • 12ª CLASSE<br>2º TRIMESTRE • RESOLUÇÕES</div>
+  </header>
+
+  <div class="chapter-title">
+    <span>Preparação Antecipada • Sumário Oficial</span>
+    <h1>Cálculo Integral, Otimização e Números Complexos</h1>
+  </div>
+
+  <h2>I. Teorema de Bolzano e Aplicações Numéricas</h2>
+
+  <div class="ex-block">
+    <div class="ex-num">Exercício 1 (Existência e Unicidade de Raiz)</div>
+    <div class="ex-enunciado">Mostra que a equação <span class="math">e<sup>-x</sup> = x</span> admite uma e uma só solução real no intervalo <span class="math">]0, 1[</span>.</div>
+    <div class="res-label">RESOLUÇÃO</div>
+    <div class="res-step"><strong>1. Função auxiliar e continuidade:</strong> Definimos <span class="math">f(x) = e<sup>-x</sup> - x</span>. Sendo diferença de funções contínuas em <span class="math">ℝ</span>, <span class="math">f</span> é contínua em <span class="math">[0, 1]</span>.</div>
+    <div class="res-step"><strong>2. Teorema de Bolzano:</strong> <span class="math">f(0) = e<sup>0</sup> - 0 = 1 &gt; 0</span> e <span class="math">f(1) = e<sup>-1</sup> - 1 ≈ -0,63 &lt; 0</span>. Como <span class="math">f(0) · f(1) &lt; 0</span>, existe pelo menos um zero <span class="math">c ∈ ]0, 1[</span>.</div>
+    <div class="res-step"><strong>3. Unicidade via monotonia:</strong> Derivando: <span class="math">f'(x) = -e<sup>-x</sup> - 1</span>. Como <span class="math">e<sup>-x</sup> &gt; 0</span> para todo <span class="math">x ∈ ℝ</span>, temos <span class="math">f'(x) &lt; 0</span> (estritamente decrescente). Logo, o zero é único.</div>
+  </div>
+
+  <div class="ex-block">
+    <div class="ex-num">Exercício 2 (Método da Bissecção)</div>
+    <div class="ex-enunciado">Aplica 3 iterações do método da bissecção para localizar a raiz de <span class="math">f(x) = x<sup>3</sup> + x - 3 = 0</span> no intervalo inicial <span class="math">[1, 2]</span>.</div>
+    <div class="res-label">RESOLUÇÃO</div>
+    <div class="res-step"><strong>Verificação inicial:</strong> <span class="math">f(1) = -1 &lt; 0</span> e <span class="math">f(2) = 7 &gt; 0</span>.</div>
+    <div class="res-step"><strong>Iteração 1:</strong> Ponto médio <span class="math">x<sub>1</sub> = <span class="frac"><span>1+2</span><span>2</span></span> = 1,5</span>. Calculamos <span class="math">f(1,5) = 3,375 + 1,5 - 3 = +1,875 &gt; 0</span>. Como <span class="math">f(1)·f(1,5) &lt; 0</span>, novo intervalo: <span class="math">[1 ; 1,5]</span>.</div>
+    <div class="res-step"><strong>Iteração 2:</strong> Ponto médio <span class="math">x<sub>2</sub> = <span class="frac"><span>1+1,5</span><span>2</span></span> = 1,25</span>. Calculamos <span class="math">f(1,25) ≈ 1,953 + 1,25 - 3 = +0,203 &gt; 0</span>. Novo intervalo: <span class="math">[1 ; 1,25]</span>.</div>
+    <div class="res-step"><strong>Iteração 3:</strong> Ponto médio <span class="math">x<sub>3</sub> = <span class="frac"><span>1+1,25</span><span>2</span></span> = 1,125</span>. Calculamos <span class="math">f(1,125) ≈ 1,424 + 1,125 - 3 = -0,451 &lt; 0</span>. A raiz pertence a <span class="math">[1,125 ; 1,25]</span> com erro inferior a <span class="math">0,0625</span>.</div>
+  </div>
+
+  <h2>II. Problemas de Otimização</h2>
+
+  <div class="ex-block">
+    <div class="ex-num">Exercício 3 (Otimização Geométrica com Restrição)</div>
+    <div class="ex-enunciado">Pretende-se fabricar uma lata cilíndrica fechada com volume fixo de <span class="math">V = 54π cm<sup>3</sup></span>. Determina o raio <span class="math">r</span> e a altura <span class="math">h</span> que minimizam a área total de metal utilizada.</div>
+    <div class="res-label">RESOLUÇÃO</div>
+    <div class="res-step"><strong>1. Restrição de volume:</strong> <span class="math">πr<sup>2</sup>h = 54π ⇒ h = <span class="frac"><span>54</span><span>r<sup>2</sup></span></span></span> (<span class="math">r &gt; 0</span>).</div>
+    <div class="res-step"><strong>2. Função Área Total:</strong> <span class="math">A(r) = 2πr<sup>2</sup> + 2πrh = 2πr<sup>2</sup> + 2πr(<span class="frac"><span>54</span><span>r<sup>2</sup></span></span>) = 2πr<sup>2</sup> + <span class="frac"><span>108π</span><span>r</span></span></span>.</div>
+    <div class="res-step"><strong>3. Derivada e ponto crítico:</strong> <span class="math">A'(r) = 4πr - <span class="frac"><span>108π</span><span>r<sup>2</sup></span></span> = 0 ⇒ 4r<sup>3</sup> = 108 ⇒ r<sup>3</sup> = 27 ⇒ r = 3 cm</span>.</div>
+    <div class="res-step"><strong>4. Verificação e altura:</strong> <span class="math">A''(r) = 4π + <span class="frac"><span>216π</span><span>r<sup>3</sup></span></span> &gt; 0</span> (Mínimo). Logo, <span class="math">r = 3 cm</span> e <span class="math">h = <span class="frac"><span>54</span><span>9</span></span> = 6 cm</span>.</div>
+  </div>
+  <h2>III. Primitivas e Integral Indefinido</h2>
+
+  <div class="ex-block">
+    <div class="ex-num">Exercício 4 (Primitivação por Substituição)</div>
+    <div class="ex-enunciado">Calcula a primitiva: <span class="math">I = ∫ <span class="frac"><span>x</span><span>√(x<sup>2</sup> + 4)</span></span> dx</span></div>
+    <div class="res-label">RESOLUÇÃO</div>
+    <div class="res-step"><strong>1. Mudança de variável:</strong> Seja <span class="math">u = x<sup>2</sup> + 4</span>. Derivando: <span class="math">du = 2x dx ⇒ x dx = <span class="frac"><span>du</span><span>2</span></span></span>.</div>
+    <div class="res-step"><strong>2. Integração na variável u:</strong> <span class="math">I = ∫ <span class="frac"><span>1</span><span>√u</span></span> · <span class="frac"><span>du</span><span>2</span></span> = <span class="frac"><span>1</span><span>2</span></span> ∫ u<sup>-1/2</sup> du = <span class="frac"><span>1</span><span>2</span></span> · <span class="frac"><span>u<sup>1/2</sup></span><span>1/2</span></span> + C = √u + C</span>.</div>
+    <div class="res-step"><strong>3. Voltar a x:</strong> <span class="math">I = √(x<sup>2</sup> + 4) + C</span>.</div>
+  </div>
+
+  <div class="ex-block">
+    <div class="ex-num">Exercício 5 (Integração por Partes)</div>
+    <div class="ex-enunciado">Calcula: <span class="math">I = ∫ x · ln(x) dx</span> (<span class="math">x &gt; 0</span>).</div>
+    <div class="res-label">RESOLUÇÃO</div>
+    <div class="res-step"><strong>1. Escolhas (<span class="math">∫ u·dv = u·v - ∫ v·du</span>):</strong> <span class="math">u = ln(x) ⇒ du = <span class="frac"><span>1</span><span>x</span></span> dx</span>; &nbsp;<span class="math">dv = x dx ⇒ v = <span class="frac"><span>x<sup>2</sup></span><span>2</span></span></span>.</div>
+    <div class="res-step"><strong>2. Aplicação da fórmula:</strong> <span class="math">I = <span class="frac"><span>x<sup>2</sup></span><span>2</span></span>ln(x) - ∫ <span class="frac"><span>x<sup>2</sup></span><span>2</span></span> · <span class="frac"><span>1</span><span>x</span></span> dx = <span class="frac"><span>x<sup>2</sup></span><span>2</span></span>ln(x) - <span class="frac"><span>1</span><span>2</span></span> ∫ x dx = <span class="frac"><span>x<sup>2</sup></span><span>2</span></span>ln(x) - <span class="frac"><span>x<sup>2</sup></span><span>4</span></span> + C</span>.</div>
+  </div>
+
+  <h2>IV. Integrais Definidos (Áreas e Volumes)</h2>
+
+  <div class="ex-block">
+    <div class="ex-num">Exercício 6 (Área Delimitada com Três Interseções)</div>
+    <div class="ex-enunciado">Determina a área da região limitada pelas curvas <span class="math">y = x<sup>3</sup> - 3x</span> e <span class="math">y = x</span>.</div>
+    <div class="res-label">RESOLUÇÃO</div>
+    <div class="res-step"><strong>1. Pontos de interseção:</strong> <span class="math">x<sup>3</sup> - 3x = x ⇒ x<sup>3</sup> - 4x = 0 ⇒ x(x - 2)(x + 2) = 0</span>. Raízes: <span class="math">x = -2, x = 0, x = 2</span>.</div>
+    <div class="res-step"><strong>2. Estudo de sinal:</strong> Em <span class="math">]-2, 0[</span>, <span class="math">x<sup>3</sup> - 3x &gt; x</span>. Em <span class="math">]0, 2[</span>, <span class="math">x &gt; x<sup>3</sup> - 3x</span>.</div>
+    <div class="res-step"><strong>3. Soma dos integrais:</strong> <span class="math">A = ∫<sub>-2</sub><sup>0</sup> (x<sup>3</sup> - 4x) dx + ∫<sub>0</sub><sup>2</sup> (4x - x<sup>3</sup>) dx = [<span class="frac"><span>x<sup>4</sup></span><span>4</span></span> - 2x<sup>2</sup>]<sub>-2</sub><sup>0</sup> + [2x<sup>2</sup> - <span class="frac"><span>x<sup>4</sup></span><span>4</span></span>]<sub>0</sub><sup>2</sup> = (0 - (4 - 8)) + ((8 - 4) - 0) = 4 + 4 = 8 u.a.</span></div>
+  </div>
+
+  <div class="ex-block">
+    <div class="ex-num">Exercício 7 (Volume de Sólido de Revolução)</div>
+    <div class="ex-enunciado">Calcula o volume do sólido gerado pela rotação, em torno do eixo Ox, da região limitada por <span class="math">y = √x</span>, o eixo Ox e a recta <span class="math">x = 4</span>.</div>
+    <div class="res-label">RESOLUÇÃO</div>
+    <div class="res-step"><strong>Fórmula:</strong> <span class="math">V = π ∫<sub>a</sub><sup>b</sup> [f(x)]<sup>2</sup> dx = π ∫<sub>0</sub><sup>4</sup> (√x)<sup>2</sup> dx = π ∫<sub>0</sub><sup>4</sup> x dx = π [<span class="frac"><span>x<sup>2</sup></span><span>2</span></span>]<sub>0</sub><sup>4</sup> = π(<span class="frac"><span>16</span><span>2</span></span> - 0) = 8π u.v.</span></div>
+  </div>
+
+  <h2>V. Números Complexos e Domínio Plano</h2>
+
+  <div class="ex-block">
+    <div class="ex-num">Exercício 8 (Fórmula de De Moivre e Forma Trigonométrica)</div>
+    <div class="ex-enunciado">Dado <span class="math">z = 1 + i√3</span>, calcula <span class="math">z<sup>6</sup></span> na forma algébrica.</div>
+    <div class="res-label">RESOLUÇÃO</div>
+    <div class="res-step"><strong>1. Módulo e argumento:</strong> <span class="math">r = |z| = √(1<sup>2</sup> + (√3)<sup>2</sup>) = 2</span>. Como <span class="math">cos(θ) = <span class="frac"><span>1</span><span>2</span></span></span> e <span class="math">sen(θ) = <span class="frac"><span>√3</span><span>2</span></span></span> (1º Quadrante), <span class="math">θ = <span class="frac"><span>π</span><span>3</span></span></span>.</div>
+    <div class="res-step"><strong>2. Potenciação (De Moivre):</strong> <span class="math">z<sup>6</sup> = 2<sup>6</sup> · cis(6 · <span class="frac"><span>π</span><span>3</span></span>) = 64 · cis(2π) = 64(cos 2π + i·sen 2π) = 64(1 + 0i) = 64</span>.</div>
+  </div>
+
+  <div class="ex-block">
+    <div class="ex-num">Exercício 9 (Região no Plano de Argand)</div>
+    <div class="ex-enunciado">Representa analiticamente no plano cartesiano a condição: <span class="math">|z - 1| = |z - 3i|</span> e <span class="math">|z| ≤ 4</span>.</div>
+    <div class="res-label">RESOLUÇÃO</div>
+    <div class="res-step"><strong>1. Mediatriz (<span class="math">|z - 1| = |z - 3i|</span>):</strong> Substituindo <span class="math">z = x + yi</span>: <span class="math">(x - 1)<sup>2</sup> + y<sup>2</sup> = x<sup>2</sup> + (y - 3)<sup>2</sup> ⇒ -2x + 1 = -6y + 9 ⇒ y = <span class="frac"><span>1</span><span>3</span></span>x + <span class="frac"><span>4</span><span>3</span></span></span> (segmento de recta mediatriz entre A(1,0) e B(0,3)).</div>
+    <div class="res-step"><strong>2. Interseção com <span class="math">|z| ≤ 4</span>:</strong> É a corda da recta <span class="math">y = <span class="frac"><span>1</span><span>3</span></span>x + <span class="frac"><span>4</span><span>3</span></span></span> contida no interior e fronteira do círculo centrado na origem de raio <span class="math">R = 4</span>.</div>
+  </div>
+
+  <footer class="footer">
+    <span>Dynamic System 1.7 • Material de Apoio Académico</span>
+    <span>Matemática • 12ª Classe • Eletrónica e Telecomunicações</span>
+  </footer>
+
+</body>
+</html>
