@@ -1,0 +1,43 @@
+{
+  "prerequisitos": [
+    {
+      "titulo": "Potências e Radiciação",
+      "descricao": "Regras de expoentes negativos e fracionários (<span class='math'>x<sup>-n</sup> = <span class='frac'><span>1</span><span>x<sup>n</sup></span></span></span> e <span class='math'><sup>n</sup>√(x<sup>m</sup>) = x<sup>m/n</sup></span>), essenciais para derivar funções sem erros.",
+      "exemplo": "Transformar <span class='math'><span class='frac'><span>1</span><span>√x</span></span></span> em <span class='math'>x<sup>-1/2</sup></span> antes de aplicar a regra da potência."
+    },
+    {
+      "titulo": "Exponenciais e Logaritmos",
+      "descricao": "Propriedades operatórias de <span class='math'>ln(x)</span> e <span class='math'>e<sup>x</sup></span>, mudança de base e resolução de equações exponenciais.",
+      "exemplo": "<span class='math'>ln(a · b) = ln(a) + ln(b)</span> e <span class='math'>lim<sub>x→0</sub> <span class='frac'><span>e<sup>x</sup> - 1</span><span>x</span></span> = 1</span>."
+    },
+    {
+      "titulo": "Fatoração e Limites Notáveis",
+      "descricao": "Casos notáveis e levantamento de indeterminações <span class='math'><span class='frac'><span>0</span><span>0</span></span></span> antes de verificar a continuidade num ponto.",
+      "exemplo": "<span class='math'>a<sup>2</sup> - b<sup>2</sup> = (a - b)(a + b)</span> para simplificar frações algébricas."
+    }
+  ],
+  "materiais": [
+    {
+      "id": "mat-1t-derivabilidade",
+      "trimestre": "1T",
+      "disciplina": "matematica",
+      "titulo": "Continuidade e Derivabilidade num Ponto",
+      "resumo": "Como verificar as 3 condições de continuidade e calcular derivadas laterais por definição em funções por ramos.",
+      "prerequisito": "Limites laterais e módulo |x|",
+      "exercicio_exemplo": "Verifica se <span class='math'>f(x) = |x - 2|</span> é derivável no ponto <span class='math'>x<sub>0</sub> = 2</span>.",
+      "resolucao_passo_a_passo": "<strong>1. Continuidade:</strong> lim<sub>x→2⁻</sub> |x - 2| = 0, lim<sub>x→2⁺</sub> |x - 2| = 0 e f(2) = 0 (Contínua).<br><strong>2. Derivada à esquerda:</strong> f'<sub>-</sub>(2) = lim<sub>x→2⁻</sub> <span class='frac'><span>-(x - 2) - 0</span><span>x - 2</span></span> = -1.<br><strong>3. Derivada à direita:</strong> f'<sub>+</sub>(2) = lim<sub>x→2⁺</sub> <span class='frac'><span>(x - 2) - 0</span><span>x - 2</span></span> = +1.<br><strong>4. Conclusão:</strong> Como f'<sub>-</sub>(2) ≠ f'<sub>+</sub>(2), a função não é derivável em x<sub>0</sub> = 2 (ponto anguloso).",
+      "pdf_url": "#"
+    },
+    {
+      "id": "ele-1t-capacitor",
+      "trimestre": "1T",
+      "disciplina": "eletronica",
+      "titulo": "Aplicação Prática: Derivadas na Carga de um Condensador",
+      "resumo": "Entende como a corrente elétrica num circuito RC (<span class='math'>i(t) = C · <span class='frac'><span>dv</span><span>dt</span></span></span>) é na prática a derivada da tensão no tempo.",
+      "prerequisito": "Derivada da função exponencial e<sup>-t/RC</sup>",
+      "exercicio_exemplo": "Dado <span class='math'>v(t) = 5(1 - e<sup>-t/0.01</sup>)</span>, determina a corrente inicial <span class='math'>i(0)</span> para <span class='math'>C = 100 μF</span>.",
+      "resolucao_passo_a_passo": "<strong>1. Derivamos a tensão:</strong> <span class='frac'><span>dv</span><span>dt</span></span> = 5 · <span class='frac'><span>1</span><span>0.01</span></span> e<sup>-100t</sup> = 500 e<sup>-100t</sup>.<br><strong>2. Multiplicamos pela capacitância (10<sup>-4</sup> F):</strong> i(t) = 10<sup>-4</sup> · 500 e<sup>-100t</sup> = 0.05 e<sup>-100t</sup> A.<br><strong>3. Em t = 0:</strong> i(0) = 50 mA.",
+      "pdf_url": "#"
+    }
+  ]
+}
