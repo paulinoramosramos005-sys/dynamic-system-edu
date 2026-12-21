@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://paulinoramosramos005-sys.github.io/dynamic-system-edu/sitemap.xml
